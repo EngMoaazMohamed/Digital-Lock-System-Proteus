@@ -10,7 +10,7 @@
 
 ## Proteus Simulation
 
-![Simulation](Simulation.png)
+![Simulation](Simulation.jpeg)
 
 ## Project Description
 
